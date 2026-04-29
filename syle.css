@@ -1,0 +1,71 @@
+/* Estilo geral */
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(180deg, #0d0d0d, #1a1a1a);
+    color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Container principal */
+main {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(20, 20, 20, 0.85);
+    border: 2px solid #6a0dad;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(106, 13, 173, 0.8);
+}
+
+/* Cada passo da história */
+.passo {
+    display: none;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+/* Imagens */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+/* Texto */
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Botões */
+button {
+    background: #6a0dad;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(106, 13, 173, 0.7);
+}
+
+button:hover {
+    background: #9b30ff;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(155, 48, 255, 0.9);
+}
+
+/* Animação de transição */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
